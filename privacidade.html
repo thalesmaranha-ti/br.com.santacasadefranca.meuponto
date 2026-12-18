@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fc">
+  <title>Política de Privacidade — Meu Ponto (Santa Casa de Franca)</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #17233c;
+      background: #f4f7fc;
+      --muted: #526179;
+      --blue: #3158d5;
+      --border: #e4e9f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 18px;
+      background:
+        radial-gradient(ellipse at 50% 0, #e6edff 0, transparent 55%),
+        #f4f7fc;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 42px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: #fff;
+      box-shadow: 0 20px 60px rgb(34 54 93 / 8%);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--blue);
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+    }
+
+    .updated {
+      margin: 0 0 26px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.12rem;
+      color: #17233c;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 16px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .highlight {
+      margin-top: 22px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #f4f7fc;
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: #36455e;
+    }
+
+    a {
+      color: var(--blue);
+      text-underline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <p class="eyebrow">Grupo Santa Casa de Franca</p>
+    <h1>Política de Privacidade — Meu Ponto</h1>
+    <p class="updated">Última atualização: 18 de dezembro de 2026 • Pacote: <code>br.com.santacasadefranca.meuponto</code></p>
+
+    <p>
+      O aplicativo <strong>Meu Ponto</strong> foi desenvolvido para facilitar o acesso dos colaboradores do
+      <strong>Grupo Santa Casa de Franca</strong> às suas marcações e comprovantes de ponto no portal oficial do sistema
+      <strong>Senior</strong>. Esta política descreve como as informações são tratadas dentro do aplicativo.
+    </p>
+
+    <h2>1. Dados informados pelo usuário</h2>
+    <p>Para realizar a autenticação no portal corporativo, o aplicativo solicita opcionalmente:</p>
+    <ul>
+      <li><strong>Login corporativo (CPF):</strong> utilizado para compor o identificador de acesso no domínio institucional (<code>@santacasadefranca.com.br</code>).</li>
+      <li><strong>Senha de acesso ao portal Senior:</strong> utilizada exclusivamente para autenticar o usuário na página oficial de login ou recuperação de senha.</li>
+    </ul>
+
+    <h2>2. Armazenamento local e criptografia</h2>
+    <ul>
+      <li>O salvamento de usuário e senha é <strong>totalmente opcional</strong> e ocorre somente quando o usuário marca a opção correspondente na tela inicial.</li>
+      <li>Quando ativado, as credenciais ficam armazenadas <strong>exclusivamente no próprio dispositivo do usuário</strong>, protegidas por criptografia (AES-GCM via <strong>Android Keystore</strong>) e sem backup automático em nuvem (<code>allowBackup="false"</code>).</li>
+      <li>O aplicativo não possui servidor próprio e não envia suas credenciais para terceiros.</li>
+    </ul>
+
+    <h2>3. Comunicação com o portal Senior</h2>
+    <p>
+      Durante o login, consulta de marcações ou recuperação de senha, o aplicativo carrega diretamente em WebView segura
+      o ambiente oficial do Senior (<code>https://platform.senior.com.br</code>) por meio de conexão criptografada (HTTPS).
+      Todos os registros de ponto, comprovantes e dados cadastrais permanecem sob responsabilidade do ambiente oficial do Senior
+      e da política interna da Santa Casa de Franca.
+    </p>
+
+    <h2>4. Compartilhamento de dados e publicidade</h2>
+    <ul>
+      <li>O aplicativo <strong>não exibe anúncios</strong>.</li>
+      <li>O aplicativo <strong>não utiliza</strong> rastreadores de publicidade (Advertising ID) nem ferramentas de análise comportamental de terceiros.</li>
+      <li>Nenhum dado é vendido, alugado ou compartilhado com terceiros.</li>
+    </ul>
+
+    <h2>5. Exclusão de dados pelo usuário</h2>
+    <p>
+      O usuário pode remover imediatamente quaisquer credenciais salvas tocando em
+      <strong>"Limpar usuário e senha salvos"</strong> na tela inicial, desmarcando a opção de salvar credenciais antes de entrar,
+      limpando os dados do aplicativo nas configurações do Android ou desinstalando o aplicativo.
+    </p>
+
+    <h2>6. Segurança e público-alvo</h2>
+    <p>
+      Este aplicativo destina-se exclusivamente ao uso profissional por colaboradores adultos maiores de 18 anos da
+      Santa Casa de Franca.
+    </p>
+
+    <h2>7. Contato</h2>
+    <p>
+      Em caso de dúvidas sobre esta Política de Privacidade ou sobre o uso do aplicativo, entre em contato com a equipe de
+      Tecnologia da Informação da <strong>Santa Casa de Franca</strong> pelos canais internos de atendimento ou pelo e-mail de
+      suporte informado na ficha oficial do aplicativo na Google Play Store.
+    </p>
+
+    <div class="highlight">
+      <strong>Resumo:</strong> suas credenciais nunca saem do seu aparelho para servidores de terceiros — elas são usadas apenas para preencher e autenticar seu acesso diretamente no portal oficial <code>platform.senior.com.br</code>.
+    </div>
+  </main>
+</body>
+</html>
